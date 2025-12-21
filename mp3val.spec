@@ -13,6 +13,7 @@ Group: Sound
 Url: https://mp3val.sourceforge.net/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
+BuildRequires:	make
 %description
 MP3val is a small, high-speed tool for MPEG audio files validation and
 (optionally) fixing problems. It was primarily designed for
