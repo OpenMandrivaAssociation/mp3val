@@ -22,7 +22,7 @@ MPEG versions and layers.
 
 %prep
 %setup -q -n %name-%version-src
-%patch -p1
+%patch 0 -p1
 chmod 644 changelog.txt manual.html
 
 %build
